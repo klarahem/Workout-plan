@@ -1,0 +1,27 @@
+{
+  "short_name": "AI Fitness",
+  "name": "AI Fitness Planner",
+  "description": "Your AI-powered personal trainer to generate workout plans and track your progress.",
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0f172a",
+  "background_color": "#0f172a",
+  "icons": [
+    {
+      "src": "https://www.gstatic.com/images/icons/material/apps/fonts/1x/catalog/v5/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "https://www.gstatic.com/a/common/images/logo_192x192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://www.gstatic.com/a/common/images/logo_512x512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "8-Week Fitness Planner",
+  "description": "Generate a personalized 8-week walking and running plan to help you achieve your weight loss goals. This app uses AI to calculate your required activity and create a progressive schedule.",
+  "requestFramePermissions": []
+}
